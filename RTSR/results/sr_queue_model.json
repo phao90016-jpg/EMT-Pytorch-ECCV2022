@@ -1,0 +1,118 @@
+{
+ "budget_ms": 16.666666666666668,
+ "cases": [
+  {
+   "name": "GPU M1（文档记录值）",
+   "t_ms": 20.6,
+   "completion": 0.8091
+  },
+  {
+   "name": "CPU ESPCN 默认档",
+   "t_ms": 886.0,
+   "completion": 0.0188
+  },
+  {
+   "name": "CPU M1 (EDSR 8x9)",
+   "t_ms": 1012.0,
+   "completion": 0.0165
+  }
+ ],
+ "stage2": [
+  {
+   "ue": 6,
+   "scheme": "conv",
+   "net_fsr": 99.633,
+   "GPU M1（文档记录值）": 80.609,
+   "CPU ESPCN 默认档": 1.874,
+   "CPU M1 (EDSR 8x9)": 1.641
+  },
+  {
+   "ue": 6,
+   "scheme": "rtsr",
+   "net_fsr": 99.85,
+   "GPU M1（文档记录值）": 80.785,
+   "CPU ESPCN 默认档": 1.878,
+   "CPU M1 (EDSR 8x9)": 1.644
+  },
+  {
+   "ue": 9,
+   "scheme": "conv",
+   "net_fsr": 99.73,
+   "GPU M1（文档记录值）": 80.688,
+   "CPU ESPCN 默认档": 1.876,
+   "CPU M1 (EDSR 8x9)": 1.642
+  },
+  {
+   "ue": 9,
+   "scheme": "rtsr",
+   "net_fsr": 99.907,
+   "GPU M1（文档记录值）": 80.831,
+   "CPU ESPCN 默认档": 1.879,
+   "CPU M1 (EDSR 8x9)": 1.645
+  },
+  {
+   "ue": 12,
+   "scheme": "conv",
+   "net_fsr": 99.657,
+   "GPU M1（文档记录值）": 80.628,
+   "CPU ESPCN 默认档": 1.875,
+   "CPU M1 (EDSR 8x9)": 1.641
+  },
+  {
+   "ue": 12,
+   "scheme": "rtsr",
+   "net_fsr": 99.897,
+   "GPU M1（文档记录值）": 80.823,
+   "CPU ESPCN 默认档": 1.879,
+   "CPU M1 (EDSR 8x9)": 1.645
+  },
+  {
+   "ue": 15,
+   "scheme": "conv",
+   "net_fsr": 99.377,
+   "GPU M1（文档记录值）": 80.402,
+   "CPU ESPCN 默认档": 1.869,
+   "CPU M1 (EDSR 8x9)": 1.637
+  },
+  {
+   "ue": 15,
+   "scheme": "rtsr",
+   "net_fsr": 99.807,
+   "GPU M1（文档记录值）": 80.75,
+   "CPU ESPCN 默认档": 1.877,
+   "CPU M1 (EDSR 8x9)": 1.644
+  },
+  {
+   "ue": 18,
+   "scheme": "conv",
+   "net_fsr": 99.327,
+   "GPU M1（文档记录值）": 80.361,
+   "CPU ESPCN 默认档": 1.868,
+   "CPU M1 (EDSR 8x9)": 1.636
+  },
+  {
+   "ue": 18,
+   "scheme": "rtsr",
+   "net_fsr": 99.87,
+   "GPU M1（文档记录值）": 80.801,
+   "CPU ESPCN 默认档": 1.879,
+   "CPU M1 (EDSR 8x9)": 1.645
+  },
+  {
+   "ue": 23,
+   "scheme": "conv",
+   "net_fsr": 98.207,
+   "GPU M1（文档记录值）": 79.455,
+   "CPU ESPCN 默认档": 1.847,
+   "CPU M1 (EDSR 8x9)": 1.617
+  },
+  {
+   "ue": 23,
+   "scheme": "rtsr",
+   "net_fsr": 99.847,
+   "GPU M1（文档记录值）": 80.782,
+   "CPU ESPCN 默认档": 1.878,
+   "CPU M1 (EDSR 8x9)": 1.644
+  }
+ ]
+}
