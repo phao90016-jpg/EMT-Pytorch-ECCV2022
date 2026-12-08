@@ -1,0 +1,88 @@
+{
+ "fps": 60.0,
+ "frames": 720,
+ "model_loss": 0.0,
+ "sweep": [
+  {
+   "t_sr_ms": 5.0,
+   "shown": 720,
+   "total": 720,
+   "fsr_pct": 100.0,
+   "sr_pct": 100.0,
+   "dropped": 0,
+   "mean_latency_ms": 5.0
+  },
+  {
+   "t_sr_ms": 10.0,
+   "shown": 720,
+   "total": 720,
+   "fsr_pct": 100.0,
+   "sr_pct": 100.0,
+   "dropped": 0,
+   "mean_latency_ms": 10.0
+  },
+  {
+   "t_sr_ms": 14.0,
+   "shown": 720,
+   "total": 720,
+   "fsr_pct": 100.0,
+   "sr_pct": 100.0,
+   "dropped": 0,
+   "mean_latency_ms": 14.07
+  },
+  {
+   "t_sr_ms": 16.0,
+   "shown": 720,
+   "total": 720,
+   "fsr_pct": 100.0,
+   "sr_pct": 100.0,
+   "dropped": 0,
+   "mean_latency_ms": 17.52
+  },
+  {
+   "t_sr_ms": 17.0,
+   "shown": 701,
+   "total": 720,
+   "fsr_pct": 97.361,
+   "sr_pct": 97.361,
+   "dropped": 19,
+   "mean_latency_ms": 23.88
+  },
+  {
+   "t_sr_ms": 20.0,
+   "shown": 598,
+   "total": 720,
+   "fsr_pct": 83.056,
+   "sr_pct": 83.056,
+   "dropped": 122,
+   "mean_latency_ms": 28.35
+  },
+  {
+   "t_sr_ms": 25.0,
+   "shown": 479,
+   "total": 720,
+   "fsr_pct": 66.528,
+   "sr_pct": 66.528,
+   "dropped": 241,
+   "mean_latency_ms": 33.36
+  },
+  {
+   "t_sr_ms": 30.0,
+   "shown": 399,
+   "total": 720,
+   "fsr_pct": 55.417,
+   "sr_pct": 55.417,
+   "dropped": 321,
+   "mean_latency_ms": 38.55
+  },
+  {
+   "t_sr_ms": 50.0,
+   "shown": 240,
+   "total": 720,
+   "fsr_pct": 33.333,
+   "sr_pct": 33.333,
+   "dropped": 480,
+   "mean_latency_ms": 57.99
+  }
+ ]
+}

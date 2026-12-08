@@ -1,43 +1,51 @@
 {
  "fps": 60.0,
  "pdb_ms": 10.0,
- "frames": 600,
+ "frames": 360,
+ "model_interval_s": 6.0,
+ "model_kb": 530,
+ "model_loss": 0.5,
+ "models_arrived": 1,
  "cases": [
   {
    "case": "GPU M1（文档记录值）",
    "t_sr_ms": 20.6,
-   "processed": 484,
-   "total": 600,
-   "fsr_pct": 80.667,
-   "mean_latency_ms": 29.01,
-   "dropped": 116
+   "shown": 290,
+   "total": 360,
+   "fsr_pct": 80.556,
+   "sr_pct": 80.556,
+   "dropped": 70,
+   "mean_latency_ms": 28.93
   },
   {
    "case": "CPU ESPCN 默认档",
    "t_sr_ms": 886.0,
-   "processed": 12,
-   "total": 600,
-   "fsr_pct": 2.0,
-   "mean_latency_ms": 893.32,
-   "dropped": 588
+   "shown": 7,
+   "total": 360,
+   "fsr_pct": 1.944,
+   "sr_pct": 1.944,
+   "dropped": 353,
+   "mean_latency_ms": 892.4
   },
   {
    "case": "CPU M1 (EDSR 8x9)",
    "t_sr_ms": 1012.0,
-   "processed": 10,
-   "total": 600,
+   "shown": 6,
+   "total": 360,
    "fsr_pct": 1.667,
-   "mean_latency_ms": 1018.83,
-   "dropped": 590
+   "sr_pct": 1.667,
+   "dropped": 354,
+   "mean_latency_ms": 1016.83
   },
   {
    "case": "理想（恰好 60 FPS）",
    "t_sr_ms": 16.67,
-   "processed": 594,
-   "total": 600,
-   "fsr_pct": 99.0,
-   "mean_latency_ms": 23.1,
-   "dropped": 6
+   "shown": 356,
+   "total": 360,
+   "fsr_pct": 98.889,
+   "sr_pct": 98.889,
+   "dropped": 4,
+   "mean_latency_ms": 22.9
   }
  ]
 }
