@@ -87,6 +87,7 @@
 | [`docs/05_答辩材料.md`](docs/05_答辩材料.md) | 一页纸提纲 + 详稿 + 预设问答 |
 | [`docs/06_FSR视角结果.md`](docs/06_FSR视角结果.md) | **FSR 指标的两阶段对照**（与满意率的关系）|
 | [`docs/07_DNN算力基线.md`](docs/07_DNN算力基线.md) | **超分推理实测耗时**（决定 DNN 联仿的规模）|
+| [`docs/08_DNN联仿方案.md`](docs/08_DNN联仿方案.md) | **带 DNN 的仿真方案**：判据、三种方案、推荐路径 |
 | [`docs/CHANGELOG.md`](docs/CHANGELOG.md) | **文档结构调整记录** |
 | [`algorithm/README.md`](algorithm/README.md) | 算法层工具与脚本 |
 
