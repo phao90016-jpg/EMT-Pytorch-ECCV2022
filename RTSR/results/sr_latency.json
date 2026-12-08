@@ -1,0 +1,50 @@
+[
+ {
+  "label": "M1",
+  "blocks": 8,
+  "feats": 9,
+  "res": "270p->540p",
+  "ms": 102.6,
+  "params_K": 16.0
+ },
+ {
+  "label": "M1",
+  "blocks": 8,
+  "feats": 9,
+  "res": "540p->1080p",
+  "ms": 1012.1,
+  "params_K": 16.0
+ },
+ {
+  "label": "M2",
+  "blocks": 8,
+  "feats": 26,
+  "res": "270p->540p",
+  "ms": 539.9,
+  "params_K": 129.8
+ },
+ {
+  "label": "M2",
+  "blocks": 8,
+  "feats": 26,
+  "res": "540p->1080p",
+  "ms": 2826.6,
+  "params_K": 129.8
+ },
+ {
+  "label": "M3",
+  "blocks": 16,
+  "feats": 64,
+  "res": "270p->540p",
+  "ms": 3311.6,
+  "params_K": 1369.9
+ },
+ {
+  "label": "M3",
+  "blocks": 16,
+  "feats": 64,
+  "res": "540p->1080p",
+  "ms": 14500.3,
+  "params_K": 1369.9
+ }
+]
